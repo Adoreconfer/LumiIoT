@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Smart Lampa z automatyczną regulacją jasności" company="Uniwersytet Rzeszowski — Zespół LumiIoT" webLink="" view-date="2026-11-01" view-index="0" gantt-divider-location="743" resource-divider-location="375" version="3.3.3330" locale="en_US">
+    <description><![CDATA[Harmonogram projektu inżynierskiego: Smart Lampa z automatyczną regulacją jasności (ESP32, taśma LED COB RGB WS2811 24 V, zasilacz 24 V/2 A, przetwornica XL4015, przycisk TTP223B, enkoder EC11P12-L20, algorytm Fuzzy Logic). Zespół: Diana Vaida, Mikołaj Kopacz, Artur Jurkowski.]]></description>
+    <view zooming-state="default:8" id="gantt-chart">
+        <field id="tpd3" name="Name" width="587" order="0"/>
+        <field id="tpd4" name="Begin date" width="11" order="1"/>
+        <field id="tpd5" name="End date" width="50" order="2"/>
+        <field id="tpd8" name="Coordinator" width="94" order="3"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="240" order="0"/>
+        <field id="1" name="Default role" width="116" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+        <date year="2026" month="11" date="11" type="HOLIDAY"><![CDATA[Narodowe Święto Niepodległości]]></date>
+        <date year="2026" month="12" date="23" type="HOLIDAY"><![CDATA[Przerwa świąteczna]]></date>
+        <date year="2026" month="12" date="24" type="HOLIDAY"><![CDATA[Wigilia]]></date>
+        <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Boże Narodzenie]]></date>
+        <date year="2026" month="12" date="26" type="HOLIDAY"><![CDATA[Drugi dzień Świąt]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Przerwa świąteczna]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Przerwa świąteczna]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Przerwa świąteczna]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Sylwester]]></date>
+        <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Nowy Rok]]></date>
+        <date year="2027" month="1" date="6" type="HOLIDAY"><![CDATA[Święto Trzech Króli]]></date>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+            <taskproperty id="tpc0" name="Nakład [h]" type="custom" valuetype="int"/>
+            <taskproperty id="tpc1" name="Wymagania" type="custom" valuetype="text"/>
+        </taskproperties>
+        <task id="100" uid="0e843a73fe434dedb2bc5f3b3dba837f" name="Etap 1. Analiza i domknięcie wymagań" color="#3b82f6" meeting="false" start="2026-10-26" duration="7" complete="0" expand="true">
+            <task id="1" uid="64bb03508cf9477688c0fd4d31c3b732" name="T01: Doprecyzować wymagania (RF/RNF), UC01–UC03 i zakres MVP" color="#3b82f6" meeting="false" start="2026-10-26" duration="5" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RF-01..04, UC01–03
+Nakład pracy: 8 h
+Kryterium ukończenia (DoD): Zaakceptowana karta zakresu MVP oraz tabela wymagań w rozdz. 2 dokumentacji.]]></notes>
+                <depend id="2" type="1" difference="2" hardness="Strong"/>
+                <depend id="4" type="2" difference="0" hardness="Strong"/>
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="8"/>
+                <customproperty taskproperty-id="tpc1" value="RF-01..04, UC01–03"/>
+            </task>
+            <task id="2" uid="82c2ed99317f4ad8b1894716457fe88b" name="T02: Dobrać i zamówić podzespoły (ESP32, WS2811, XL4015, TTP223B, EC11)" color="#3b82f6" meeting="false" start="2026-10-28" duration="5" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-01, RNF-04
+Nakład pracy: 6 h
+Kryterium ukończenia (DoD): Złożone zamówienia i zweryfikowana zgodność napięciowa (24 V / 5 V).]]></notes>
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="6"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-01, RNF-04"/>
+            </task>
+        </task>
+        <task id="200" uid="3e0d66fd511c402e9f22c02ee99985db" name="Etap 2. Projekt rozwiązania" color="#8b5cf6" meeting="false" start="2026-11-02" duration="8" complete="0" expand="true">
+            <task id="3" uid="f7d56058261442e1868f0fd5b1d05baf" name="T03: Zaprojektować schemat elektryczny (24 V, XL4015, ESP32, WS2811)" color="#8b5cf6" meeting="false" start="2026-11-04" duration="5" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-01, RNF-04
+Nakład pracy: 10 h
+Kryterium ukończenia (DoD): Kompletny schemat połączeń z uwzględnieniem zasilania 24 V/2 A i kondensatorów.]]></notes>
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="10"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-01, RNF-04"/>
+            </task>
+            <task id="4" uid="b3ab1de662634e79a5825a2a8f83fd9d" name="T04: Zaprojektować model 3D obudowy lampy (dyfuzor, czujnik, TTP223B, EC11)" color="#8b5cf6" meeting="false" start="2026-11-02" duration="8" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-04
+Nakład pracy: 14 h
+Kryterium ukończenia (DoD): Gotowe pliki STL/CAD sprawdzone pod kątem wymiarów podzespołów.]]></notes>
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="14"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-04"/>
+            </task>
+            <task id="5" uid="b63adcf536bd460195be0803625e6317" name="T05: Opracować model zbiorów rozmytych (3 progi) i architekturę firmware'u" color="#8b5cf6" meeting="false" start="2026-11-02" duration="8" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RF-01, RF-03
+Nakład pracy: 12 h
+Kryterium ukończenia (DoD): Zdefiniowane funkcje przynależności Fuzzy Logic i reguły wnioskowania.]]></notes>
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="12"/>
+                <customproperty taskproperty-id="tpc1" value="RF-01, RF-03"/>
+            </task>
+            <task id="6" uid="277191d2dcaa47f2960fd5844bd1eece" name="M1: Zatwierdzenie projektu i skompletowanie podzespołów" color="#1e293b" meeting="true" start="2026-11-13" duration="0" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: E1–E2
+Nakład pracy: 0 h
+Kryterium ukończenia (DoD): Wszystkie komponenty fizycznie dostępne, schemat i CAD zatwierdzone.]]></notes>
+                <depend id="7" type="2" difference="0" hardness="Strong"/>
+                <depend id="8" type="2" difference="0" hardness="Strong"/>
+                <depend id="9" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="0"/>
+                <customproperty taskproperty-id="tpc1" value="E1–E2"/>
+            </task>
+        </task>
+        <task id="300" uid="fe30b0d8b9934e769986c5911ea143ef" name="Etap 3. Pierwszy działający przyrost (MVP)" color="#10b981" meeting="false" start="2026-11-13" duration="10" complete="0" expand="true">
+            <task id="7" uid="e29132c7ab124ad982bf5022767a74c4" name="T06: Zmontować układ zasilania (24 V → XL4015 → 5 V) i podłączyć ESP32 + LED" color="#10b981" meeting="false" start="2026-11-13" duration="7" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-01, RNF-04
+Nakład pracy: 12 h
+Kryterium ukończenia (DoD): Stabilne 5 V na wyjściu przetwornicy, taśma WS2811 reaguje na sygnał z ESP32.]]></notes>
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="12"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-01, RNF-04"/>
+            </task>
+            <task id="8" uid="2d9af19f243643c9af78a2d94c2d6e45" name="T07: Zaimplementować odczyt czujnika, średnią kroczącą i bazowy Fuzzy Logic" color="#10b981" meeting="false" start="2026-11-13" duration="10" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RF-01, RF-02, RF-03, UC01
+Nakład pracy: 16 h
+Kryterium ukończenia (DoD): ESP32 płynnie zmienia jasność LED w 3 progach na podstawie odczytu fotorezystora.]]></notes>
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="16"/>
+                <customproperty taskproperty-id="tpc1" value="RF-01, RF-02, RF-03, UC01"/>
+            </task>
+            <task id="9" uid="ba02e3ed52a44b9b8511b067b75b0f06" name="T08: Wydrukować prototyp obudowy 3D i dopasować mocowanie elektroniki" color="#10b981" meeting="false" start="2026-11-13" duration="8" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-04
+Nakład pracy: 10 h
+Kryterium ukończenia (DoD): Wydrukowana obudowa testowa z listą ewentualnych korekt wymiarowych.]]></notes>
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="10"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-04"/>
+            </task>
+            <task id="10" uid="a4088aada50f40a49d606525243a0ae5" name="M2: Działający prototyp MVP (automatyczna regulacja jasności UC01)" color="#1e293b" meeting="true" start="2026-11-27" duration="0" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: UC01
+Nakład pracy: 0 h
+Kryterium ukończenia (DoD): Demonstracja pełnego przebiegu UC01 na stanowisku testowym.]]></notes>
+                <depend id="11" type="2" difference="0" hardness="Strong"/>
+                <depend id="12" type="2" difference="0" hardness="Strong"/>
+                <depend id="13" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="0"/>
+                <customproperty taskproperty-id="tpc1" value="UC01"/>
+            </task>
+        </task>
+        <task id="400" uid="38c2a4ae25b44cc5abb89983d4a0a1a1" name="Etap 4. Rozbudowa funkcji" color="#f59e0b" meeting="false" start="2026-11-27" duration="9" complete="0" expand="true">
+            <task id="11" uid="80b585cbebaf47af8166e3ae2bbb2114" name="T09: Zaimplementować regulację koloru taśmy LED enkoderem EC11P12-L20" color="#f59e0b" meeting="false" start="2026-11-27" duration="7" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: UC02
+Nakład pracy: 12 h
+Kryterium ukończenia (DoD): Obrót enkodera płynnie zmienia kolor taśmy, błędne impulsy są odrzucane.]]></notes>
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="12"/>
+                <customproperty taskproperty-id="tpc1" value="UC02"/>
+            </task>
+            <task id="12" uid="e11b2f3b23ac405a966446e39d199632" name="T10: Zaimplementować przycisk TTP223B (UC03) i wykresy portu szeregowego" color="#f59e0b" meeting="false" start="2026-11-27" duration="7" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RF-04, UC03
+Nakład pracy: 10 h
+Kryterium ukończenia (DoD): Dotyk przełącza tryb/stan lampy; monitor portu szeregowego rysuje wykres Fuzzy Logic.]]></notes>
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="10"/>
+                <customproperty taskproperty-id="tpc1" value="RF-04, UC03"/>
+            </task>
+            <task id="13" uid="bddf8c1e953d424386d70a3004867b6d" name="T11: Wprowadzić poprawki CAD i wydrukować finalną obudowę 3D z dyfuzorem" color="#f59e0b" meeting="false" start="2026-11-27" duration="9" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-04
+Nakład pracy: 14 h
+Kryterium ukończenia (DoD): Finalna obudowa bez luzów, bezpieczna izolacja toru 24 V i 5 V.]]></notes>
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="14"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-04"/>
+            </task>
+        </task>
+        <task id="500" uid="0dfbcb5836e945349a54f9f3eb9c0e35" name="Etap 5. Integracja, testy i poprawki" color="#ef4444" meeting="false" start="2026-12-10" duration="11" complete="0" expand="true">
+            <task id="14" uid="639dc3c8c9814b5b8a4faa1e0a795f3c" name="T12: Zintegrować elektronikę w obudowie 3D i przetestować UC01–UC03" color="#ef4444" meeting="false" start="2026-12-10" duration="7" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: UC01–UC03
+Nakład pracy: 12 h
+Kryterium ukończenia (DoD): Złożony prototyp przechodzi pozytywnie wszystkie scenariusze główne i alternatywne.]]></notes>
+                <depend id="15" type="1" difference="2" hardness="Strong"/>
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="12"/>
+                <customproperty taskproperty-id="tpc1" value="UC01–UC03"/>
+            </task>
+            <task id="15" uid="c229df8392684c078d8bdba65fe5ba6b" name="T13: Przeprowadzić test stabilności (min. 1 h) i strojenie eliminacji migotania" color="#ef4444" meeting="false" start="2026-12-14" duration="5" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-02, RNF-03
+Nakład pracy: 10 h
+Kryterium ukończenia (DoD): Raport z min. 60 min ciągłej pracy bez zawieszeń i migotania na granicy progów.]]></notes>
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+                <depend id="17" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="10"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-02, RNF-03"/>
+            </task>
+            <task id="16" uid="79cc93ba5d5341eb91462dbe24c7ee3a" name="T14: Wdrożyć poprawki po testach (bufor bezpieczeństwa)" color="#ef4444" meeting="false" start="2026-12-21" duration="4" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: RNF-02, RNF-03
+Nakład pracy: 8 h
+Kryterium ukończenia (DoD): Zamknięta lista wykrytych usterek, gotowy egzemplarz do demonstracji.]]></notes>
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="8"/>
+                <customproperty taskproperty-id="tpc1" value="RNF-02, RNF-03"/>
+            </task>
+        </task>
+        <task id="600" uid="a110d3344e3442eb8d24869353516b70" name="Etap 6. Dokumentacja i oddanie" color="#06b6d4" meeting="false" start="2026-12-21" duration="8" complete="0" expand="true">
+            <task id="17" uid="55dcc7fbf3fe4230914414a64cc6e635" name="T15: Zredagować dokumentację końcową w LaTeX (rozdz. 4.1–4.5) i README" color="#06b6d4" meeting="false" start="2026-12-21" duration="7" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: Dokumentacja
+Nakład pracy: 14 h
+Kryterium ukończenia (DoD): Dokumentacja kompiluje się bez błędów w Overleaf, README umożliwia uruchomienie.]]></notes>
+                <depend id="19" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="14"/>
+                <customproperty taskproperty-id="tpc1" value="Dokumentacja"/>
+            </task>
+            <task id="18" uid="32ab6d988e2d42e3aa78f49435736977" name="T16: Przygotować prezentację końcową i scenariusz demonstracji na żywo" color="#06b6d4" meeting="false" start="2027-01-07" duration="4" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: Oddanie
+Nakład pracy: 8 h
+Kryterium ukończenia (DoD): Gotowe slajdy, nagranie zapasowe działania lampy i próba prezentacji.]]></notes>
+                <depend id="19" type="2" difference="0" hardness="Strong"/>
+                <customproperty taskproperty-id="tpc0" value="8"/>
+                <customproperty taskproperty-id="tpc1" value="Oddanie"/>
+            </task>
+            <task id="19" uid="18ddf9cd8ffc4032b637f42439113a66" name="M3: Oddanie końcowe projektu i demonstracja Smart Lampy" color="#1e293b" meeting="true" start="2027-01-13" duration="0" complete="0" expand="true">
+                <notes><![CDATA[Wymagania: Cały projekt
+Nakład pracy: 0 h
+Kryterium ukończenia (DoD): Oddana dokumentacja PDF, repozytorium kodu i działający prototyp.]]></notes>
+                <customproperty taskproperty-id="tpc0" value="0"/>
+                <customproperty taskproperty-id="tpc1" value="Cały projekt"/>
+            </task>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Mikołaj Kopacz" function="Default:1" contacts="" phone=""/>
+        <resource id="1" name="Artur Jurkowski" function="Default:1" contacts="" phone=""/>
+        <resource id="2" name="Diana Vaida" function="Default:1" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="6" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="10" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="11" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="15" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="17" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="16" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="3" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="7" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="14" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="19" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous>
+        <previous-tasks name="Plan bazowy (Baseline)">
+            <previous-task id="100" start="2026-10-26" duration="7" meeting="false" super="true"/>
+            <previous-task id="1" start="2026-10-26" duration="5" meeting="false" super="false"/>
+            <previous-task id="2" start="2026-10-28" duration="5" meeting="false" super="false"/>
+            <previous-task id="200" start="2026-11-02" duration="9" meeting="false" super="true"/>
+            <previous-task id="3" start="2026-11-04" duration="5" meeting="false" super="false"/>
+            <previous-task id="4" start="2026-11-02" duration="8" meeting="false" super="false"/>
+            <previous-task id="5" start="2026-11-02" duration="8" meeting="false" super="false"/>
+            <previous-task id="6" start="2026-11-13" duration="0" meeting="true" super="false"/>
+            <previous-task id="300" start="2026-11-13" duration="11" meeting="false" super="true"/>
+            <previous-task id="7" start="2026-11-13" duration="7" meeting="false" super="false"/>
+            <previous-task id="8" start="2026-11-13" duration="10" meeting="false" super="false"/>
+            <previous-task id="9" start="2026-11-13" duration="8" meeting="false" super="false"/>
+            <previous-task id="10" start="2026-11-27" duration="0" meeting="true" super="false"/>
+            <previous-task id="400" start="2026-11-27" duration="9" meeting="false" super="true"/>
+            <previous-task id="11" start="2026-11-27" duration="7" meeting="false" super="false"/>
+            <previous-task id="12" start="2026-11-27" duration="7" meeting="false" super="false"/>
+            <previous-task id="13" start="2026-11-27" duration="9" meeting="false" super="false"/>
+            <previous-task id="500" start="2026-12-10" duration="11" meeting="false" super="true"/>
+            <previous-task id="14" start="2026-12-10" duration="7" meeting="false" super="false"/>
+            <previous-task id="15" start="2026-12-14" duration="5" meeting="false" super="false"/>
+            <previous-task id="16" start="2026-12-21" duration="4" meeting="false" super="false"/>
+            <previous-task id="600" start="2026-12-21" duration="9" meeting="false" super="true"/>
+            <previous-task id="17" start="2026-12-21" duration="7" meeting="false" super="false"/>
+            <previous-task id="18" start="2027-01-07" duration="4" meeting="false" super="false"/>
+            <previous-task id="19" start="2027-01-13" duration="0" meeting="true" super="false"/>
+        </previous-tasks>
+    </previous>
+    <roles roleset-name="Default"/>
+</project>
