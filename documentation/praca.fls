@@ -1,6 +1,6 @@
-PWD c:\Users\diana\Desktop\LumiIoT\Doc Projekt Inzynierski
+PWD c:\Users\diana\Desktop\LumiIoT\documentation
 INPUT C:\Users\diana\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\diana\Desktop\LumiIoT\Doc Projekt Inzynierski\praca.tex
+INPUT c:\Users\diana\Desktop\LumiIoT\documentation\praca.tex
 OUTPUT praca.log
 INPUT .\urdpl.cls
 INPUT urdpl.cls
@@ -450,15 +450,31 @@ OUTPUT chapters\chapter002.aux
 INPUT .\chapters\chapter002.tex
 INPUT .\chapters\chapter002.tex
 INPUT chapters\chapter002.tex
+INPUT .\figures\cirkit-drawio.png
+INPUT .\figures\cirkit-drawio.png
+INPUT .\figures\cirkit-drawio.png
+INPUT .\figures\cirkit-drawio.png
+INPUT .\figures\cirkit-drawio.png
+INPUT .\figures\cirkit-drawio.png
+INPUT .\figures\cirkit-drawio.png
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\tfm\google\carlito\Crlt-Italic-osf-t1.tfm
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\tfm\google\carlito\Crlt-Italic-osf-t1.tfm
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\vf\google\carlito\Crlt-Italic-osf-t1.vf
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\tfm\google\carlito\Crlt-Italic-osf-t1--base.tfm
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\vf\google\carlito\Crlt-osf-t1.vf
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\tfm\google\carlito\Crlt-osf-t1--base.tfm
+INPUT C:\Users\diana\AppData\Roaming\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Users\diana\AppData\Roaming\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Users\diana\AppData\Roaming\MiKTeX\tex\latex\psnfss\t1pcr.fd
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\courier\pcrr8t.tfm
+INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\courier\pcrr8t.vf
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\courier\pcrr8r.tfm
+INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\base\8r.enc
 INPUT .\praca.bbl
 INPUT .\praca.bbl
 INPUT praca.bbl
+INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ecrm1000.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ecti1000.tfm
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\tfm\google\carlito\Crlt-osf-t1.tfm
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\tfm\google\carlito\Crlt-Bold-osf-t1.tfm
 INPUT .\praca.lof
@@ -506,9 +522,21 @@ INPUT .\appendix\statement-A.aux
 INPUT appendix\statement-A.aux
 INPUT .\praca.out
 INPUT .\praca.out
+INPUT C:\Users\diana\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecti1000.pk
+INPUT C:\Users\diana\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecti1000.pk
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\type1\google\carlito\Crlt-Bold.pfb
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\type1\google\carlito\Crlt-Bold.pfb
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\type1\google\carlito\Crlt-Italic.pfb
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\type1\google\carlito\Crlt-Italic.pfb
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\type1\google\carlito\Crlt-Regular.pfb
 INPUT C:\Users\diana\AppData\Roaming\MiKTeX\fonts\type1\google\carlito\Crlt-Regular.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi7.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi7.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\urw\courier\ucrr8a.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\urw\courier\ucrr8a.pfb

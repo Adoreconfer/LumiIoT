@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.1)  9 NOV 2026 21:38
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.1)  9 DEC 2026 22:41
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/diana/Desktop/LumiIoT/Doc Projekt Inzynierski/praca.tex"
-(c:/Users/diana/Desktop/LumiIoT/Doc Projekt Inzynierski/praca.tex
+**c:/Users/diana/Desktop/LumiIoT/documentation/praca.tex
+(c:/Users/diana/Desktop/LumiIoT/documentation/praca.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (urdpl.cls *** [urdpl.cls] --- (ZG, EZ) v2.0 <30.09.2025> ***
@@ -1027,13 +1027,33 @@ Rozdzia\l  2.
 
 
 ]
+<figures/cirkit-drawio.png, id=102, 540.5796pt x 349.0641pt>
+File: figures/cirkit-drawio.png Graphic file (type png)
+<use figures/cirkit-drawio.png>
+Package pdftex.def Info: figures/cirkit-drawio.png  used on input line 46.
+(pdftex.def)             Requested size: 426.79135pt x 275.5925pt.
 LaTeX Font Info:    Font shape `T1/Crlt-OsF/m/sl' in size <10> not available
-(Font)              Font shape `T1/Crlt-OsF/m/it' tried instead on input line 75.
+(Font)              Font shape `T1/Crlt-OsF/m/it' tried instead on input line 55.
 LaTeX Font Info:    Font shape `T1/Crlt-OsF/m/sl' in size <9> not available
-(Font)              Font shape `T1/Crlt-OsF/m/it' tried instead on input line 75.
+(Font)              Font shape `T1/Crlt-OsF/m/it' tried instead on input line 55.
 Package babel Info: 'polish' activates 'polish' shorthands.
-(babel)             Reported on input line 75.
- [8]) [9] (praca.bbl) [10
+(babel)             Reported on input line 55.
+ [8 <./figures/cirkit-drawio.png>] (C:\Users\diana\AppData\Roaming\MiKTeX\tex/latex/psnfss\t1pcr.fd) [9{C:/Program Files/MiKTeX/fonts/enc/dvips/base/8r.enc}] [10]) [11] (praca.bbl
+Underfull \hbox (badness 10000) in paragraph at lines 4--10
+[]\T1/Crlt-OsF/m/n/10 Media-Comp.  Ta-±ma led cob rgb cy-frowa 24 v ws2811, 576d.  Al-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--10
+\T1/Crlt-OsF/m/n/10 le-gro.  Do-st¦p: 9 grud-nia 2026.  URL: []$\T1/cmr/m/it/10 https : / / allegro . pl / oferta /
+ []
+
+
+Overfull \hbox (4.35574pt too wide) in paragraph at lines 4--10
+\T1/cmr/m/it/10 tasma-[]led-[]1m-[]cob-[]rgb-[]cyfrowa-[]24v-[]576d-[]mocna-[]magic-[]pixel-[]adresowalna-[]ws2811-[]16586243432$[]\T1/Crlt-OsF/m/n/10 . 
+ []
+
+) [12
 
 
 
@@ -1041,32 +1061,32 @@ Package babel Info: 'polish' activates 'polish' shorthands.
 \tf@lof=\write6
 \openout6 = `praca.lof'.
 
- [11
+ [13
 
 ] (praca.lot)
 \tf@lot=\write7
 \openout7 = `praca.lot'.
 
- [12
+ [14
 
 ] (praca.lol)
 \tf@lol=\write8
 \openout8 = `praca.lol'.
 
- [13
+ [15
 
 
 ] (praca.lop)
 \tf@lop=\write9
 \openout9 = `praca.lop'.
 
- [14
+ [16
 
 
 ]
 \openout2 = `chapters/abstract.aux'.
 
- (chapters/abstract.tex) [15
+ (chapters/abstract.tex) [17
 
 
 
@@ -1088,7 +1108,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 25--27
 
  []
 
-) [16
+) [18
 
 
 
@@ -1108,20 +1128,20 @@ L3 programming layer <2025-12-24>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `praca.out' has not changed.
-(rerunfilecheck)             Checksum: 89B2E0830613A7BFEEB2A974355B0F23;2159.
+(rerunfilecheck)             Checksum: 3FB6C73A2735EE4AB17A8FC993B167D6;2174.
  ) 
 Here is how much of TeX's memory you used:
- 34131 strings out of 467871
- 679622 string characters out of 5428444
- 1223611 words of memory out of 5000000
- 62360 multiletter control sequences out of 15000+600000
- 735095 words of font info for 76 fonts, out of 8000000 for 9000
+ 34192 strings out of 467871
+ 680352 string characters out of 5428444
+ 1227611 words of memory out of 5000000
+ 62406 multiletter control sequences out of 15000+600000
+ 737165 words of font info for 80 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 88i,12n,131p,599b,1262s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/diana/AppData/Roaming/MiKTeX/fonts/type1/google/carlito/Crlt-Bold.pfb><C:/Users/diana/AppData/Roaming/MiKTeX/fonts/type1/google/carlito/Crlt-Italic.pfb><C:/Users/diana/AppData/Roaming/MiKTeX/fonts/type1/google/carlito/Crlt-Regular.pfb>
-Output written on praca.pdf (14 pages, 298346 bytes).
+ 88i,13n,131p,787b,1253s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\diana\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk><C:/Users/diana/AppData/Roaming/MiKTeX/fonts/type1/google/carlito/Crlt-Bold.pfb><C:/Users/diana/AppData/Roaming/MiKTeX/fonts/type1/google/carlito/Crlt-Italic.pfb><C:/Users/diana/AppData/Roaming/MiKTeX/fonts/type1/google/carlito/Crlt-Regular.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb>
+Output written on praca.pdf (16 pages, 2675715 bytes).
 PDF statistics:
- 204 PDF objects out of 1000 (max. 8388607)
- 46 named destinations out of 1000 (max. 500000)
- 130 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 277 PDF objects out of 1000 (max. 8388607)
+ 53 named destinations out of 1000 (max. 500000)
+ 135 words of extra memory for PDF output out of 10000 (max. 10000000)
 

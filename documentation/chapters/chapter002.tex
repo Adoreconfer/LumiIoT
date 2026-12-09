@@ -4,20 +4,20 @@
 
 \textbf{Wymagania funkcjonalne:}
 \begin{itemize}
-\item Autonomiczna i płynna zmiana jasności świecenia lampy (w 3 zdefiniowanych progach) w zależności od zmian natężenia światła w pomieszczeniu \cite{karta_projektu}.
-\item Ciągłe monitorowanie poziomu oświetlenia otoczenia z wykorzystaniem zintegrowanego czujnika natężenia światła (np. fotorezystora) \cite{karta_projektu}.
-\item Przetwarzanie i przeliczanie zebranych danych z czujnika za pomocą specjalnego algorytmu wykorzystującego zbiory rozmyte i wnioskowanie (Fuzzy Logic) \cite{karta_projektu}.
-\item Prezentacja przetwarzania poprawności danych z czujnika przez algorytm rozmyty z wykorzystaniem wykresów (np. w monitorze portu szeregowego) \cite{karta_projektu}.
+\item Autonomiczna i płynna zmiana jasności świecenia lampy (w 3 zdefiniowanych progach) w zależności od zmian natężenia światła w pomieszczeniu.
+\item Ciągłe monitorowanie poziomu oświetlenia otoczenia z wykorzystaniem zintegrowanego czujnika natężenia światła (np. fotorezystora).
+\item Przetwarzanie i przeliczanie zebranych danych z czujnika za pomocą specjalnego algorytmu wykorzystującego zbiory rozmyte i wnioskowanie (Fuzzy Logic).
+\item Prezentacja przetwarzania poprawności danych z czujnika przez algorytm rozmyty z wykorzystaniem wykresów (np. w monitorze portu szeregowego).
 \end{itemize}
 
 \textbf{Wymagania niefunkcjonalne:}
 \begin{itemize}
-\item Oparcie systemu na mikrokontrolerze ESP32 połączonym z modułem oświetleniowym w postaci taśmy LED WS2812 \cite{karta_projektu}.
-\item Zapewnienie stabilności działania prototypu oznaczającej pracę bez zawieszania się układu przez co najmniej 1 godzinę ciągłej pracy \cite{karta_projektu}.
-\item Eliminacja problemu wizualnego „migotania” lampy na granicy wartości zbiorów rozmytych poprzez zaimplementowanie funkcji uśredniania wyników (np. średnia krocząca z czujnika) oraz właściwe dostrojenie logiki \cite{karta_projektu}.
-\item Wykorzystanie w schemacie elektrycznym zewnętrznego zasilacza 5V i kondensatorów ze względu na ryzyko dużego poboru prądu przez taśmę LED \cite{karta_projektu}.
-\item Umieszczenie komponentów w bezpiecznej, spasowanej obudowie przygotowanej z wykorzystaniem technologii druku 3D \cite{karta_projektu}.
-\item Zmniejszenie zmęczenia oczu użytkownika i ograniczenie zużycia prądu dzięki wprowadzonej optymalizacji \cite{karta_projektu}.
+\item Oparcie systemu na mikrokontrolerze ESP32 połączonym z modułem oświetleniowym w postaci taśmy LED WS2812.
+\item Zapewnienie stabilności działania prototypu oznaczającej pracę bez zawieszania się układu przez co najmniej 1 godzinę ciągłej pracy.
+\item Eliminacja problemu wizualnego „migotania” lampy na granicy wartości zbiorów rozmytych poprzez zaimplementowanie funkcji uśredniania wyników (np. średnia krocząca z czujnika) oraz właściwe dostrojenie logiki.
+\item Wykorzystanie w schemacie elektrycznym zewnętrznego zasilacza 5V i kondensatorów ze względu na ryzyko dużego poboru prądu przez taśmę LED.
+\item Umieszczenie komponentów w bezpiecznej, spasowanej obudowie przygotowanej z wykorzystaniem technologii druku 3D.
+\item Zmniejszenie zmęczenia oczu użytkownika i ograniczenie zużycia prądu dzięki wprowadzonej optymalizacji.
 \end{itemize}
 
 \section{Planowane podzespoły lampy}
@@ -25,21 +25,74 @@
 Poniżej zestawiono podzespoły prototypu lampy oraz ich podstawowe parametry i funkcje.
 
 \begin{itemize}
-\item \textbf{Taśma LED COB RGB WS2811} — długość: 2~m; napięcie znamionowe: 24~V DC; moc: 42~W (21~W/m); gęstość: 576 diod/m; sterownik: WS2811; rodzaj: adresowalna taśma RGB COB.
-\item \textbf{Zasilacz 24~V / 2~A (48~W)} — napięcie wyjściowe: 24~V DC; maksymalny prąd wyjściowy: 2~A; moc znamionowa: 48~W. Prąd taśmy 42~W przy 24~V: około 1{,}75~A.
+\item \textbf{Taśma LED COB RGB WS2811} — długość: 2~m; napięcie znamionowe: 24~V DC; moc: 42~W (21~W/m); deklarowana liczba diod: 576D/m; sterownik: WS2811; rodzaj: adresowalna taśma COB RGB; stopień ochrony: IP20; szerokość: 10~mm; cięcie co 5~cm. Oferta podaje dla odcinka 1~m moc 21~W i zasilanie 24~V DC~\cite{tasma_led_allegro}.
+\item \textbf{Zasilacz 24~V / 2~A (48~W)} — napięcie wyjściowe: 24~V DC; maksymalny prąd wyjściowy: 2~A; moc znamionowa: 48~W. Prąd taśmy 42~W przy 24~V: około 1{,}75~A..
 \item \textbf{Przetwornica obniżająca XL4015 5~A (DC--DC)} — napięcie wejściowe: 4--38~V DC; regulowane napięcie wyjściowe: 1{,}2--36~V DC; maksymalny deklarowany prąd wyjściowy: 5~A. Przeznaczenie: obniżenie napięcia z szyny 24~V dla układu sterującego. 
 \item \textbf{Pojemnościowy przycisk dotykowy TTP223B} — napięcie zasilania: 2{,}5--5~V DC; wyjście: cyfrowe SIG; funkcja: obsługa dotykowa lampy.
-\item \textbf{Enkoder obrotowy EC11P12-L20} — typ: EC11P12-L20; rozdzielczość: 12 impulsów/obrót; funkcja: wybór i regulacja koloru świecenia taśmy LED.
+\item \textbf{Enkoder obrotowy EC11P12-L20} — typ: EC11P12-L20; rozdzielczość: 12 impulsów/obrót; funkcja docelowa: wybór i regulacja koloru świecenia taśmy LED.
 \end{itemize}
 
 Taśma LED jest zasilana napięciem 24~V, a ESP32 napięciem 5~V. Sygnał sterujący taśmą należy podłączyć zgodnie z wymaganiami interfejsu WS2811.
+
+\section{Projekt układu elektronicznego}
+
+\subsection*{Schemat elektryczny}
+Schemat elektryczny przedstawia sposób połączenia zasilacza, przetwornicy, mikrokontrolera ESP32-S3, taśmy LED oraz elementów wejściowych. Zasilacz dostarcza napięcie 24~V DC do taśmy LED i wejścia przetwornicy XL4015. Przetwornica obniża napięcie do 5~V, które zasila płytkę ESP32 przez jej wejście 5V. Czujnik światła, enkoder obrotowy i moduł TTP223B przekazują sygnały do wejść mikrokontrolera. ESP32 wysyła sygnał sterujący do wejścia danych taśmy WS2811.
+
+Na rysunku~\ref{fig:schemat-elektryczny} przedstawiono schemat połączeń prototypu. Obejmuje on zasilacz 24~V, przetwornicę XL4015, płytkę ESP32-S3, taśmę WS2811, fotorezystor LDR, enkoder EC11 oraz przycisk TTP223B.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/cirkit-drawio.png}
+\caption{Schemat elektryczny lampy LED}
+\label{fig:schemat-elektryczny}
+\end{figure}
+
+\subsection*{Zasilanie i obliczenia obciążenia}
+Taśma LED jest zasilana napięciem 24~V DC. Dla odcinka o długości 2~m i mocy jednostkowej 21~W/m moc całkowita wynosi:
+\begin{equation}
+P_{LED}=2~\mathrm{m}\cdot 21~\mathrm{W/m}=42~\mathrm{W}.
+\end{equation}
+Prąd znamionowy wynikający z tej mocy wynosi:
+\begin{equation}
+I_{LED}=\frac{P_{LED}}{U_{LED}}=\frac{42~\mathrm{W}}{24~\mathrm{V}}\approx 1{,}75~\mathrm{A}.
+\end{equation}
+Zasilacz 24~V / 2~A ma moc znamionową 48~W, zatem pozostaje około 6~W zapasu względem deklarowanej mocy samej taśmy.
+
+Przetwornica XL4015 pracuje z napięciem wejściowym pochodzącym z szyny 24~V. Jej wyjście należy ustawić na 5~V przed podłączeniem ESP32-S3. Płytka ESP32 zasilana jest napięciem 5~V na wejściu zasilania, natomiast jej wejścia i wyjścia GPIO pracują z poziomem logicznym 3{,}3~V. Nie należy podawać 5~V bezpośrednio na GPIO. Moduł TTP223B można zasilić napięciem 3{,}3~V, aby poziom SIG był zgodny z wejściem ESP32.
+
+\subsection*{Połączenia i sygnały}
+Przypisania pinów w tabeli~\ref{tab:polaczenia} odpowiadają definicjom zastosowanym w programie main.c.
+
+\begin{table}[htbp]
+\centering
+\caption{Zestawienie połączeń układu lampy}
+\label{tab:polaczenia}
+\begin{tabularx}{\textwidth}{p{0.22\textwidth}p{0.22\textwidth}X}
+\toprule
+Element & Sygnał / zasilanie & Połączenie lub funkcja \\
+\midrule
+Taśma LED WS2811 & +24~V, GND, DI & Zasilanie 24~V; wejście DI sterowane z GPIO~5 \\
+ESP32-S3 & 5~V, GND & Zasilanie z wyjścia XL4015 ustawionego na 5~V \\
+Fotorezystor LDR & wyjście dzielnika & GPIO~4; odczyt analogowy dzielnika napięcia \\
+Enkoder EC11P12-L20 & CLK, DT & GPIO~12 i GPIO~14; docelowo regulacja koloru taśmy LED \\
+TTP223B & VCC, GND, SIG & SIG do GPIO~13; wejście skonfigurowane jako \texttt{INPUT\_PULLDOWN} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Masa zasilacza, przetwornicy, ESP32 i taśmy LED jest wspólna. Sygnał sterujący z GPIO~5 trafia do wejścia DI taśmy zgodnie z kierunkiem transmisji. Fotorezystor LDR tworzy dzielnik napięcia, którego wyjście jest podłączone do wejścia analogowego GPIO~4. Enkoder jest podłączony do GPIO~12 i GPIO~14, a wyjście SIG przycisku dotykowego TTP223B do GPIO~13. Taśma zawiera 576 fizycznych diod COB na metr. Program steruje 192 pikselami logicznymi dla odcinka 2~m; odpowiada to grupowaniu sześciu diod COB w jeden piksel.
+
+\subsection*{Zasada działania sterowania}
+Fotorezystor LDR jest podłączony do wejścia analogowego GPIO~4. Program odczytuje jego wartość co 500~ms i przelicza ją liniowo na zakres 0--100\%, a następnie wysyła wynik przez port szeregowy. W obecnej wersji programu pomiar nie steruje automatycznie jasnością taśmy i nie jest przetwarzany przez algorytm Fuzzy Logic.
+
+Enkoder przekazuje sygnały CLK i DT odpowiednio na GPIO~12 i GPIO~14. Docelowo jego obrót będzie służył do wyboru i regulacji koloru taśmy LED. W aktualnej wersji testowej programu enkoder zmienia jasność o 5 jednostek w zakresie 0--255; programowa filtracja ogranicza wpływ drgań styków. Przycisk dotykowy TTP223B przekazuje sygnał SIG do GPIO~13. Wykrycie dotyku przełącza stan lampy między włączonym i wyłączonym. Taśma jest sterowana z GPIO~5; przy włączeniu wszystkie adresowane diody otrzymują jednakową składową R, G i B, w aktualnym programie testowym enkoder reguluje jasność światła białego; docelowo będzie służył do regulacji koloru.
 
 \section{Przypadki użycia}
 
 Specyfikacje przedstawiono według schematu z instrukcji laboratoryjnej. Aktorem jest użytkownik lampy; czujnik, algorytm i ESP32 są elementami wewnętrznymi systemu.
 
-\subsection{Diagram przypadków użycia}
-Rysunek~\ref{fig:use-case-lamp} przedstawia przykładowy diagram UML dla lampy. Użytkownik inicjuje ręczną zmianę koloru i obsługę dotykową. Automatyczna regulacja jasności działa na podstawie pomiaru czujnika i jest funkcją wewnętrzną systemu.
+Rysunek~\ref{fig:use-case-lamp} przedstawia przykładowy diagram UML dla lampy. Użytkownik reguluje jasność enkoderem i przełącza lampę przyciskiem dotykowym.
 
 \begin{figure}[htbp]
 \centering
@@ -52,8 +105,8 @@ Rysunek~\ref{fig:use-case-lamp} przedstawia przykładowy diagram UML dla lampy. 
   \node[align=center] at (0,-1.82) {Użytkownik};
   \draw (2.3,1.2) rectangle (10.5,-5.1);
   \node[anchor=north] at (6.4,1.16) {Lampa LED};
-  \node[usecase] (uc1) at (6.4,0) {Automatycznie dostosuj\\jasność};
-  \node[usecase] (uc2) at (6.4,-1.6) {Ustaw kolor\\świecenia};
+  \node[usecase] (uc1) at (6.4,0) {Monitoruj natężenie\\światła};
+  \node[usecase] (uc2) at (6.4,-1.6) {Reguluj jasność};
   \node[usecase] (uc3) at (6.4,-3.2) {Obsłuż dotykowo\\lampę};
   \draw (0.45,-0.52) -- (4.2,-1.6);
   \draw (0.45,-0.52) -- (4.2,-3.2);
@@ -61,21 +114,21 @@ Rysunek~\ref{fig:use-case-lamp} przedstawia przykładowy diagram UML dla lampy. 
 \caption{Przykładowy diagram przypadków użycia lampy LED}
 \label{fig:use-case-lamp}
 \end{figure}
-\subsection*{UC01 — Automatycznie dostosuj jasność}
+\subsection*{UC01 — Monitoruj natężenie światła}
 \textbf{Aktor główny:} Użytkownik lampy.\\
-\textbf{Cel:} Automatyczne dostosowanie jasności taśmy LED do natężenia światła w otoczeniu.\\
+\textbf{Cel:} Odczyt i prezentacja pomiaru oświetlenia otoczenia.\\
 \textbf{Warunki początkowe:} Lampa jest zasilana i działa w trybie automatycznym; czujnik światła jest dostępny.\\
-\textbf{Warunek końcowy — sukces:} Jasność taśmy zostaje ustawiona na podstawie aktualnego pomiaru.\\
-\textbf{Warunek końcowy — niepowodzenie:} Przy niepoprawnym pomiarze system zachowuje ostatnią poprawną jasność.
+\textbf{Warunek końcowy — sukces:} Odczyt czujnika zostaje przeliczony i wysłany przez port szeregowy.\\
+\textbf{Warunek końcowy — niepowodzenie:} Przy błędnym odczycie wynik pomiaru może być nieprawidłowy.
 
 \textbf{Przebieg główny:}
 \begin{enumerate}
 \item System mierzy natężenie światła.
-\item System filtruje pomiar i przekazuje go do algorytmu Fuzzy Logic.
-\item Algorytm wyznacza docelową jasność.
-\item ESP32 aktualizuje jasność taśmy LED.
+\item System przelicza odczyt na wartość procentową.
+\item System wysyła wynik pomiaru przez port szeregowy.
+\item Taśma LED nie zmienia jasności na podstawie tego odczytu.
 \end{enumerate}
-\textbf{Scenariusz alternatywny A1 — niepoprawny pomiar:} System pomija aktualizację jasności i zachowuje ostatnią poprawną wartość.
+\textbf{Scenariusz alternatywny A1 — niepoprawny pomiar:} System raportuje odczyt czujnika bez zmiany jasności taśmy.
 
 \subsection*{UC02 — Ustaw kolor świecenia}
 \textbf{Aktor główny:} Użytkownik lampy.\\
@@ -89,7 +142,7 @@ Rysunek~\ref{fig:use-case-lamp} przedstawia przykładowy diagram UML dla lampy. 
 \item Użytkownik obraca enkoder.
 \item ESP32 odczytuje kierunek obrotu i aktualizuje wybrany kolor.
 \item ESP32 przesyła dane sterujące do taśmy LED.
-\item Taśma LED wyświetla ustawiony kolor.
+\item Taśma LED wyświetla wybrany kolor.
 \end{enumerate}
 \textbf{Scenariusz alternatywny A1 — niepoprawny sygnał enkodera:} System odrzuca sygnał i pozostawia dotychczasowy kolor.
 

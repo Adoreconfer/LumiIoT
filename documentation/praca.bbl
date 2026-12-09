@@ -1,9 +1,11 @@
 \begin{thebibliography}{1}
 
-\bibitem{karta_projektu}
-Vaida, Diana and others
-\newblock Karta projektu - projekt inżynierski: Smart lampa z automatyczną
-  regulacją jasności, 2026.
-\newblock Dokumentacja wewnętrzna projektu.
+\bibitem{tasma_led_allegro}
+{Media-Comp}.
+\newblock Taśma led cob rgb cyfrowa 24 v ws2811, 576d.
+\newblock Allegro.
+\newblock Dostęp: 9 grudnia 2026.
+\newblock URL:
+  \url{https://allegro.pl/oferta/tasma-led-1m-cob-rgb-cyfrowa-24v-576d-mocna-magic-pixel-adresowalna-ws2811-16586243432}.
 
 \end{thebibliography}

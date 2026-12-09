@@ -4,12 +4,12 @@
 \contentsline {chapter}{\numberline {2}Projekt}{7}{chapter.2}%
 \contentsline {section}{\numberline {2.1}Wymagania funkcjonalne i niefunkcjonalne}{7}{section.2.1}%
 \contentsline {section}{\numberline {2.2}Planowane podzespoły lampy}{7}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Przypadki użycia}{8}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Diagram przypadków użycia}{8}{subsection.2.3.1}%
-\contentsline {section}{\textbf {Bibliografia}}{10}{Item.12}%
-\contentsline {section}{\textbf {Spis rysunków}}{11}{chapter*.2}%
-\contentsline {section}{\textbf {Spis tabel}}{12}{chapter*.2}%
-\contentsline {section}{\textbf {Spis listingów}}{13}{chapter*.2}%
-\contentsline {section}{\textbf {Spis promptów}}{14}{chapter*.3}%
-\contentsline {section}{\textbf {Streszczenie}}{15}{chapter*.5}%
-\contentsline {section}{\textbf {Oświadczenie studenta o samodzielności pracy}}{16}{chapter*.6}%
+\contentsline {section}{\numberline {2.3}Projekt układu elektronicznego}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Przypadki użycia}{10}{section.2.4}%
+\contentsline {section}{\textbf {Bibliografia}}{12}{Item.12}%
+\contentsline {section}{\textbf {Spis rysunków}}{13}{chapter*.4}%
+\contentsline {section}{\textbf {Spis tabel}}{14}{chapter*.4}%
+\contentsline {section}{\textbf {Spis listingów}}{15}{chapter*.4}%
+\contentsline {section}{\textbf {Spis promptów}}{16}{chapter*.5}%
+\contentsline {section}{\textbf {Streszczenie}}{17}{chapter*.7}%
+\contentsline {section}{\textbf {Oświadczenie studenta o samodzielności pracy}}{18}{chapter*.8}%
